@@ -40,3 +40,5 @@ export function footerTemplate(info) {
     </section>
     `;
 }
+
+// export function alertsTemplate()

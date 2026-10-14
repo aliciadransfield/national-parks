@@ -3,7 +3,7 @@ import setHeaderFooter from "./setHeaderFooter.mjs";
 import { mediaCardTemplate } from "./template.mjs";
 // const parkData = getParkData();
 
-function setParkIntro(data) {
+function setParkIntro(parkData) {
   const introEl = document.querySelector(".intro");
   introEl.innerHTML = `<h1>${parkData.fullName}</h1>
   <p>${parkData.description}</p>`;
@@ -23,5 +23,9 @@ async function inti() {
   setParkIntro(parkData);
   setParkInfoLinks(links);
 }
+
+// function setAlerts(data) {
+  
+// }
 
 inti();
