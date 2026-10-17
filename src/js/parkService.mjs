@@ -231,29 +231,17 @@ export function getInfoLinks(data) {
   return withUpdatedImages;
 }
 
-// export async function getVisitorCenterData() {
-//   const options = {
-//     method: "GET",
-//     headers: {
-//       "X-Api-Key": apiKey
-//     }
-//   };
-//   let data = {};
-//   const response = await fetch(baseUrl + "visitorcenters" + "?parkCode=yell", options);
-//   // check to make sure the reponse was ok.
-//   if (response.ok) {
-//     // convert to JSON
-//     data = await response.json();
-//   } else throw new Error("response not ok");
-//   return data.data[0];
-// }
-
 export async function getParkData() {
   const parkData = await getJson("parks?parkCode=yell");
   return parkData.data[0];
 }
 
-export async function getParkAlerts() {
-  const parkAlerts = await getJson("parks?parkCode=yell");
-  return parkAlerts.data[0];
+export async function getParkAlerts(code) {
+  const parkAlerts = await getJson(`alerts?parkCode=${code}`);
+  return parkAlerts.data;
+}
+
+export async function getParkVisitorCenters() {
+  const parkData = await getJson("visitorcenters?parkCode=${code}");
+  return parkData.data;
 }
