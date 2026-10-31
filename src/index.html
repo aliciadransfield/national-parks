@@ -3,8 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>[Park Name]</title>
-    <!-- <link rel="stylesheet" href="css/style.css" /> -->
+        <title>[Park Name]</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">    
     <script type="module" src="js/main.js"></script>
   </head>
   <body>
@@ -51,20 +52,50 @@
           <a class="search-icon" href="#park-footer">
             <svg class="icon">
               <use
-                xlink:href="/images/sprite.symbol.svg#search"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                xlink:href="./images/sprite.symbol.svg#search"
               ></use>
             </svg>
             <span class="visually-hidden">Search</span>
           </a>
-          <button id="global-nav-toggle">
-            <svg class="icon">
-              <use
-                xlink:href="/images/sprite.symbol.svg#menu"
-              ></use>
-            </svg>
-            <span class="visually-hidden">Open</span> Menu
+          <button
+            id="global-nav-toggle"
+            class="global-nav__toggle"
+            aria-expanded="false"
+            aria-label="Open Menu"
+          >
+            <div class="global-nav__toggle--closed">
+              <svg class="icon">
+                <use href="./images/sprite.symbol.svg#menu"></use>
+              </svg>
+              <span class="visually-hidden">Open</span> Menu
+            </div>
+
+            <div class="global-nav__toggle--open">
+              <svg class="icon">
+                <use href="./images/sprite.symbol.svg#close"></use>
+              </svg>
+            </div>
           </button>
         </div>
+        <nav class="global-nav">
+          <h2 class="global-nav__section-heading">Explore this Park</h2>
+          <ul class="global-nav__list">
+            <li>
+                <div class="global-nav__split-button">
+                <a href="#">Plan Your Visit</a>
+                <button class="global-nav__split-button__toggle">
+                    <span class="visually-hidden"
+                    >Toggle submenu for Plan Your Visit</span
+                    >
+                    <svg class="icon" role="presentation" focusable="false">
+                      <use xlink:href="./images/sprite.symbol.svg#arrow"></use>
+                    </svg>
+                </button>
+                </div>
+            </li>
+          </ul>
+        </nav>
       </section>
       <section id="park-header">
         <div class="hero-banner">
@@ -83,9 +114,7 @@
               <a href="conditions.html">
                 <span>Info</span>
                 <svg class="icon" role="presentation" focusable="false">
-                  <use
-                    xlink:href="/images/sprite.symbol.svg#info"
-                  ></use>
+                  <use xlink:href="./images/sprite.symbol.svg#info"></use>
                 </svg>
               </a>
             </li>
@@ -93,9 +122,7 @@
               <a href="conditions.html">
                 <span>Alerts</span>
                 <svg class="icon" role="presentation" focusable="false">
-                  <use
-                    xlink:href="/images/sprite.symbol.svg#alert"
-                  ></use>
+                  <use xlink:href="./images/sprite.symbol.svg#alert"></use>
                 </svg>
               </a>
             </li>
@@ -103,9 +130,7 @@
               <a href="#">
                 <span>Maps</span>
                 <svg class="icon" role="presentation" focusable="false">
-                  <use
-                    xlink:href="/images/sprite.symbol.svg#location"
-                  ></use>
+                  <use xlink:href="./images/sprite.symbol.svg#location"></use>
                 </svg>
               </a>
             </li>
@@ -113,9 +138,7 @@
               <a href="#">
                 <span>Calendar</span>
                 <svg class="icon" role="presentation" focusable="false">
-                  <use
-                    xlink:href="/images/sprite.symbol.svg#calendar"
-                  ></use>
+                  <use xlink:href="./images/sprite.symbol.svg#calendar"></use>
                 </svg>
               </a>
             </li>
@@ -123,9 +146,7 @@
               <a href="#">
                 <span>Fees</span>
                 <svg class="icon" role="presentation" focusable="false">
-                  <use
-                    xlink:href="/images/sprite.symbol.svg#fee-22"
-                  ></use>
+                  <use xlink:href="./images/sprite.symbol.svg#fee-22"></use>
                 </svg>
               </a>
             </li>
