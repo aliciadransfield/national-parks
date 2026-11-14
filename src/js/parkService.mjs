@@ -222,7 +222,6 @@ async function getJson(url) {
   return data;
 }
 
-
 export function getInfoLinks(data) {
   const withUpdatedImages = parkInfoLinks.map((item, index) => {
     item.image = data[index + 2].url;
