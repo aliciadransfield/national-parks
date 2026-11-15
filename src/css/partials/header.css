@@ -180,6 +180,10 @@
   max-height: 1000px;
 }
 
+.global-nav__submenu.show {
+  max-height: 500px;
+}
+
 /* Hero banner */
 .hero-banner {
   display: grid;
