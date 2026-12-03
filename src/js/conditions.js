@@ -5,10 +5,10 @@ import {activityListTemplate, alertTemplate, visitorCenterTemplate} from "./temp
 import setHeaderFooter from "./setHeaderFooter.mjs";
 
 function setAlerts(alerts) {
-    const alertsContainer = document.querySelector(".alerts >ul");
-    alertsContainer.innerHTML = "";
-    const html = alerts.map(alertTemplate);
-    alertsContainer.insertAdjacentHTML("beforeend", html.join(""));
+  const alertsContainer = document.querySelector(".alerts > ul");
+  alertsContainer.innerHTML = "";
+  const html = alerts.map(alertTemplate);
+  alertsContainer.insertAdjacentHTML("afterbegin", html.join(""));
 }
 
 function setVisitorCenters(centers) {
@@ -24,13 +24,13 @@ function setActivities(activities) {
 }
 
 async function init() {
-    const parkData = await getParkData();
-    const alerts = await getParkAlerts(parkData.parkCode);
-    const visitorCenters = await getParkVisitorCenters(parkData.parkCode);
-    setHeaderFooter(parkData);
-    setAlerts(alerts)
-    setVisitorCenters(visitorCenters);
-    setActivities(parkData.activities);
+  const parkData = await getParkData();
+  const alerts = await getParkAlerts(parkData.parkCode);
+  const visitorCenters = await getParkVisitorCenters(parkData.parkCode);
+  setHeaderFooter(parkData);
+  setAlerts(alerts);
+  setVisitorCenters(visitorCenters);
+  setActivities(parkData.activities);
 }
 
 init();
