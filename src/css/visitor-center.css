@@ -1,6 +1,6 @@
 .vc-name {
   border-bottom: 1px solid var(--bs-gray-400);
-  padding-bottom: 1em;
+  padding: 1em;
   margin-bottom: 1em;
 }
 .vc-name svg {
@@ -19,12 +19,22 @@
   font-style: italic;
 }
 
+.vc-info > p {
+  margin: 1em;
+}
+
+.toggle-details {
+  padding-left: 3rem;
+}
+
 .vc-details-list svg,
 .vc-gallery svg {
   width: 1.25rem;
   height: 1.25rem;
   margin-right: 1rem;
   fill: black;
+  padding: .5em;
+  margin-bottom: 1em;
 }
 .vc-details-list summary {
   display: flex;
@@ -36,6 +46,7 @@
 
 #vcAmenities ul {
   list-style: none;
+  padding-left: 1rem;
 }
 #vcAmenities li {
   margin-bottom: 1em;
@@ -52,7 +63,6 @@
   flex-wrap: wrap;
 }
 
-/* This is an example of how to clip an image into a square shape */
 .vc-gallery img {
   width: 265px; /* set the width to the desired size */
   height: 265px; /* set the height to the same value as the width */

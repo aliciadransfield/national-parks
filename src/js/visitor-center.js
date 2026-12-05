@@ -2,17 +2,7 @@ import "../css/style.css"; // we can do this because we are using Vite...
 import "../css/visitor-center.css";
 import setHeaderFooter from "./setHeaderFooter.mjs";
 import { getParkData, getParkVisitorCenterDetails } from "./parkService.mjs";
-import {
-  vcInfoTemplate,
-  vcTitleTemplate,
-  vcDetailsTemplate,
-  vcAmenityTemplate,
-  vcImageTemplate,
-  listTemplate,
-  vcAddressesListTemplate,
-  vcDirectionsTemplate,
-  vcContactsTemplate
-} from "./templates.mjs";
+import { vcInfoTemplate, vcTitleTemplate, vcDetailsTemplate, vcAmenityTemplate, vcImageTemplate, listTemplate, vcAddressesListTemplate, vcDirectionsTemplate, vcContactsTemplate } from "./template.mjs";
 
 function getParam(param) {
   const search = location.search;
@@ -21,7 +11,6 @@ function getParam(param) {
 }
 
 function buildPage(data) {
-  // since we have all the structure in place in the HTML, this solution chooses to insert content into the existing structure instead of generating all the structure with the content
   document.querySelector(".vc-name").innerHTML = vcTitleTemplate(data.name);
   document.querySelector(".vc-info").innerHTML = vcInfoTemplate(data);
   const detailsEl = document.querySelector(".vc-details-list");

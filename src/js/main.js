@@ -22,7 +22,6 @@ async function init() {
   const links = getInfoLinks(parkData.images);
 
   setHeaderFooter(parkData);
-  // setAlerts(alerts);
   setParkIntro(parkData);
   setParkInfoLinks(links);
 }

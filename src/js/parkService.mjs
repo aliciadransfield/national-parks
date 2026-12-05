@@ -196,7 +196,7 @@ const parkInfoLinks = [
   },
   {
     name: "Visitor Centers &#x203A;",
-    link: "visitor_centers.html",
+    link: "visitor_center.html",
     image: park.images[9].url,
     description: "Learn about the visitor centers in the park."
   }
@@ -241,7 +241,7 @@ export async function getParkAlerts(code) {
 }
 
 export async function getParkVisitorCenters() {
-  const parkData = await getJson("visitorcenters?parkCode=${code}");
+  const parkData = await getJson(`visitorcenters?parkCode=${code}`);
   return parkData.data;
 }
 
